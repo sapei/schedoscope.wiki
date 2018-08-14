@@ -82,7 +82,7 @@ Let's get started:
 
     * TLS/SSL for History Server does not need to be activated. 
     
-    * Complete the steps to add the Spark 2 service.
+    * Complete the steps to add Spark 2 service.
     
     More information about adding a new service can be found on the [Cloudera documentation](https://www.cloudera.com/documentation/enterprise/latest/topics/cm_mc_add_service.html)
         
@@ -97,7 +97,7 @@ Let's get started:
         -bash-4.1$ hdfs dfs -chown -R cloudera:cloudera /hdp /user/cloudera
         -bash-4.1$ exit
 
-5. The Schedoscope git repository has been cloned in /home/cloudera/schedoscope.
+5. The Schedoscope git repository has been already cloned in /home/cloudera/schedoscope.
 
 
 5. Go into the directory `schedoscope` and build the project:
