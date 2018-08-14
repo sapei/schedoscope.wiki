@@ -70,7 +70,9 @@ Let's get started:
 
 3. Add the Spark 2 service to the cluster
         
-    * Open the Cloudera Manager UI ([http://localhost:7180](http://localhost:7180)) on your browser. Please login yourself with username **cloudera** and password **cloudera** 
+    * Open the Cloudera Manager UI ([http://localhost:7180](http://localhost:7180)) on your browser. Please login yourself with 
+        *  username: **cloudera** 
+        *  password: **cloudera** 
  
     * On the **Home** > **Status** tab, click ![dfdf](images/down-arrow.png)  to the right of the cluster name **Cloudera Quickstart** and select Add a Service. A list of service types will be displayed and select **Spark 2** as the service type. .
     
