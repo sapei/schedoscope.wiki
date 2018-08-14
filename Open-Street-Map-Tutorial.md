@@ -76,7 +76,7 @@ Let's get started:
  
     * On the **Home** > **Status** tab, click ![dfdf](images/down-arrow.png)  to the right of the cluster name **Cloudera Quickstart** and select Add a Service. A list of service types will be displayed and select **Spark 2** as the service type. .
     
-    * Afterwards select HDFS, Hive, Spark, YARN (MR2 Included) and Zookeeper as dependencies for the Spark 2
+    * Afterwards select HDFS, Hive, Spark, YARN (MR2 Included) and Zookeeper as dependencies for Spark 2
 
     * When customizing the role assignments, please choose the host **quickstart.cloudera** as history server and gateway.
 
